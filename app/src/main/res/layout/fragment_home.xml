@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/tvHomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Início"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvHomeWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bem-vindo ao TaskXP"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvHomeTotalTasks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total de tarefas: 0"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:background="@color/background"
+        android:padding="12dp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tvHomeXp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="XP atual: 0"
+        android:textSize="18sp"
+        android:textColor="@color/primary"
+        android:background="@color/background"
+        android:padding="12dp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tvHomeLevel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nível atual: 1"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_dark"
+        android:background="@color/background"
+        android:padding="12dp" />
+
+</LinearLayout>

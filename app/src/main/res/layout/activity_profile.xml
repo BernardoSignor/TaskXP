@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvProfileTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perfil"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvProfileSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resumo da sua produtividade"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvUserEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Usuário: 123@upf.br"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvTotalTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total de tarefas: 0"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvEasyTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarefas fáceis: 0"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvMediumTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarefas médias: 0"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvHardTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarefas difíceis: 0"
+            android:textSize="18sp"
+            android:textColor="@color/text_primary"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvXpTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="XP total: 0"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nível atual: 1"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_dark"
+            android:background="@color/white"
+            android:padding="16dp" />
+
+    </LinearLayout>
+</ScrollView>
