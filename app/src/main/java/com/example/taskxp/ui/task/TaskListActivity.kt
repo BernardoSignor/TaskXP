@@ -3,7 +3,6 @@ package com.example.taskxp.ui.task
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
-import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.ListView
 import android.widget.TextView
@@ -75,17 +74,7 @@ class TaskListActivity : AppCompatActivity() {
                 tvEmptyTasks.visibility = View.GONE
                 listViewTasks.visibility = View.VISIBLE
 
-                val taskTexts = taskList.map {
-                    val status = if (it.isCompleted) "Concluída" else "Pendente"
-                    "Título: ${it.title}\nCategoria: ${it.category}\nDificuldade: ${it.difficulty}\nStatus: $status"
-                }
-
-                val adapter = ArrayAdapter(
-                    this@TaskListActivity,
-                    android.R.layout.simple_list_item_1,
-                    taskTexts
-                )
-
+                val adapter = TaskAdapter(this@TaskListActivity, taskList)
                 listViewTasks.adapter = adapter
             }
         }
@@ -93,7 +82,6 @@ class TaskListActivity : AppCompatActivity() {
 
     private fun showTaskOptions(task: Task) {
         val toggleOption = if (task.isCompleted) "Marcar como pendente" else "Marcar como concluída"
-
         val options = arrayOf("Editar", toggleOption)
 
         AlertDialog.Builder(this)
