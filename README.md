@@ -52,4 +52,4 @@ Níveis:
 Login usual para testes:
 
 Usuário: 123@upf.br
-Senha: 123@upf.br
+Senha: 123
