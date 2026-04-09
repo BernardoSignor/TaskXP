@@ -1,4 +1,5 @@
 # TaskXP
+Alunos: Bernardo Signor , Vinicius Mezzomo
 TaskXP é um aplicativo Android de produtividade gamificada, desenvolvido com o objetivo de auxiliar na organização de tarefas e no acompanhamento da evolução do usuário por meio de um sistema de XP e níveis.
 
 Funcionalidades
